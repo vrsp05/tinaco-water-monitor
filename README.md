@@ -16,5 +16,5 @@ ESP32 prototype smart water tank (tinaco) monitor built for MATH 215 Unit 5. Use
 
 ### Still Need
 * **Tank & Mounting**
-  - [ ] Straight-walled cylindrical plastic container (flat bottom, uniform radius)
+  - [x] Straight-walled cylindrical plastic container (flat bottom, uniform radius)
   - [ ] 3D-printed sensor mount (centers and levels the ultrasonic sensor above the water)
