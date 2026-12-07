@@ -6,10 +6,10 @@ ESP32 prototype smart water tank (tinaco) monitor built for MATH 215 Unit 5. Use
 ### Already Have
 * **Electronics**
   - [x] ESP32 board + USB data cable
-  - [x] Ultrasonic sensor (HC-SR04 or JSN-SR04T)
-  - [x] 1 kΩ and 2 kΩ resistors (or 10 kΩ and 20 kΩ) — voltage divider to step 5V ECHO down to 3.33V for ESP32 GPIO
+  - [x] Ultrasonic sensor (HC-SR04)
+  - [x] 1 kΩ and 2 kΩ resistors — voltage divider to step 5V ECHO down to 3.33V for ESP32 GPIO
   - [x] Breadboard and jumper wires
-  - [x] I2C LCD or OLED display *(optional)*
+  - [x] I2C LCD display
 * **Measurement & Validation Tools**
   - [x] Metric ruler or tape measure
   - [x] Measuring cup (mL) or kitchen scale
