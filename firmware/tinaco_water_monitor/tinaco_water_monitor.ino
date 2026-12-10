@@ -35,7 +35,7 @@ constexpr int I2C_SCL  = 22;  // Default ESP32 I2C clock line for 20x4 LCD
 // -------------------- Calibration Constants --------------------
 // Update these 3 values after mounting the 3D-printed cap and running the pour test:
 constexpr float R_INNER_CM = 3.50f;   // Effective inner radius R of the cylindrical tank (cm)
-constexpr float D_EMPTY_CM = 10.7f;  // Sensor-to-bottom distance when tank is empty (cm)
+constexpr float D_EMPTY_CM = 11.1f;  // Sensor-to-bottom distance when tank is empty (cm)
 constexpr float D_FULL_CM  = 3.30f;   // Sensor-to-water distance at 100% straight-wall mark (cm)
 
 // Usable straight-wall height H (cm), used strictly to scale Fill % from 0% to 100%.
