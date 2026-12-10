@@ -63,8 +63,7 @@ $d_{\text{sensor}}$ from the sensor to the water surface.
 ### Water depth
 
 $$
-h = \operatorname{clamp}
-\left(D_{\text{empty}} - d_{\text{sensor}},\,0,\,H_{\max}\right)
+h = \min\left(H_{\max},\,\max\left(0,\,D_{\text{empty}} - d_{\text{sensor}}\right)\right)
 $$
 
 Here, $D_{\text{empty}}$ is the sensor-to-bottom distance, and
@@ -115,7 +114,7 @@ The displayed fill percentage scales the water depth to the calibrated
 usable height:
 
 $$
-\text{Fill}\%=\frac{h}{H_{\max}}\times100\%
+\text{Fill percentage}=\frac{h}{H_{\max}}\times100
 $$
 
 ### Calibration values
@@ -136,9 +135,9 @@ $\pi(3.50)^2(7.80)=300.18$ mL.
 
 The four detailed project documents are available in [`data/`](data/):
 
-1. [Coordinate Setup & Volume $V(h)$](data/Math%20Documentation%20%28Part%201%20of%204%29%20-%20Coordinate%20Setup%20%26%20Volume%20V%28h%29.pdf)
+1. [Coordinate Setup & Volume](data/Math%20Documentation%20%28Part%201%20of%204%29%20-%20Coordinate%20Setup%20%26%20Volume%20V%28h%29.pdf)
 2. [Mass & Weight](data/Math%20Documentation%20%28Part%202%20of%204%29%20-%20Mass%20%26%20Weight.pdf)
-3. [Center of Mass Height $\bar{z}(h)$](data/Math%20Documentation%20%28Part%203%20of%204%29%20-%20Center%20of%20Mass%20Height%20z%CC%84%28h%29.pdf)
+3. [Center of Mass Height](data/Math%20Documentation%20%28Part%203%20of%204%29%20-%20Center%20of%20Mass%20Height%20z%CC%84%28h%29.pdf)
 4. [Ready-to-Use Equations Reference](data/Math%20Documentation%20%28Part%204%20of%204%29%20-%20Ready-to-Use%20Equations%20Reference.pdf)
 
 ## Firmware Files
